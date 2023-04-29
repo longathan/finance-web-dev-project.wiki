@@ -1,4 +1,5 @@
-# This is a Demonstration of the current functionality of Fisca.
+###   This is a Demonstration of the current functionality of Fisca.
 
-***
-[![Fisca Demonstration](https://img.youtube.com/vi/GnKBu9optr4/0.jpg)](https://www.youtube.com/watch?v=GnKBu9optr4)
+
+[Click here to view the demonstration! (youtube link)](https://www.youtube.com/watch?v=GnKBu9optr4)
+
